@@ -3,7 +3,6 @@
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)](https://jupyter.org/)
 [![Build](https://img.shields.io/badge/Status-Completed-brightgreen)]()
-[![GitHub Repo Size](https://img.shields.io/github/repo-size/Brahmm-2001/Sentiment-Analysis-of-E-Commerce-Consumers)](https://github.com/Brahmm-2001/Sentiment-Analysis-of-E-Commerce-Consumers)
 
 ## Project Overview
 In the rapidly evolving landscape of e-commerce, understanding consumer sentiment is crucial for businesses to enhance customer satisfaction and optimize product offerings. This project focuses on analyzing e-commerce consumer reviews using **Machine Learning**, **Deep Learning**, and **Transformer-Based Models** to classify sentiments as positive, negative, or neutral.
